@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.HrvatskaOsobniIdentifikacijskiBroj", "src\PublicProjects.HrvatskaOsobniIdentifikacijskiBroj\PublicProjects.HrvatskaOsobniIdentifikacijskiBroj.csproj", "{B9DCFEC8-9AD5-5CE5-85EA-F20D62836A36}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.HrvatskaOsobniIdentifikacijskiBroj.Tests", "tests\PublicProjects.HrvatskaOsobniIdentifikacijskiBroj.Tests\PublicProjects.HrvatskaOsobniIdentifikacijskiBroj.Tests.csproj", "{C8B83ADA-7812-5065-A190-5E83CCCBD2CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9DCFEC8-9AD5-5CE5-85EA-F20D62836A36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9DCFEC8-9AD5-5CE5-85EA-F20D62836A36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9DCFEC8-9AD5-5CE5-85EA-F20D62836A36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9DCFEC8-9AD5-5CE5-85EA-F20D62836A36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C8B83ADA-7812-5065-A190-5E83CCCBD2CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C8B83ADA-7812-5065-A190-5E83CCCBD2CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C8B83ADA-7812-5065-A190-5E83CCCBD2CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C8B83ADA-7812-5065-A190-5E83CCCBD2CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3454F365-EB43-506A-99D2-6534AFC84D21}
+	EndGlobalSection
+EndGlobal

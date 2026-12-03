@@ -1,0 +1,16 @@
+.{
+    .name = .hrvatska_osobni_identifikacijski,
+    .version = "0.1.0",
+    .fingerprint = 0x3f298c7791bd6ee2, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
