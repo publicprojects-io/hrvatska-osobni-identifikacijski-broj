@@ -1,0 +1,51 @@
+{
+  "identifier": "hrvatska-osobni-identifikacijski-broj",
+  "crate": "hrvatska-osobni-identifikacijski-broj",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "69435151530",
+      "expected": "Ok",
+      "compact": "69435151530"
+    },
+    {
+      "id": "TV-2",
+      "input": "69435151531",
+      "expected": "Checksum",
+      "compact": "69435151531"
+    },
+    {
+      "id": "TV-3",
+      "input": "6943515153",
+      "expected": "Length",
+      "compact": "6943515153"
+    },
+    {
+      "id": "TV-4",
+      "input": "10000000000",
+      "expected": "Ok",
+      "compact": "10000000000"
+    },
+    {
+      "id": "TV-5",
+      "input": "§9435151530",
+      "expected": "Characters",
+      "compact": "§9435151530"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "69435151530",
+      "compact": "69435151530"
+    }
+  ]
+}

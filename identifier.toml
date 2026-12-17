@@ -1,0 +1,31 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "hrvatska-osobni-identifikacijski-broj"
+crate = "hrvatska-osobni-identifikacijski-broj"
+owner_team = "publicprojects-io/hrvatska-osobni-identifikacijski-broj-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+    ["69435151530", "ok"],
+    ["69435151531", "checksum"],
+    ["6943515153", "length"],
+]
+
+[country]
+name = "Hrvatska"
+name_en = "Croatia"
+iso = "HR"
+
+[identifier]
+name = "Osobni identifikacijski broj (OIB)"
+name_en = "Personal Identification Number (OIB)"
+reference_title = "Personal identification number (Croatia)"
+reference_url = "https://en.wikipedia.org/wiki/Personal_identification_number_(Croatia)"
+description = "Eleven-digit code: ten randomly assigned digits with no information about the holder, followed by an ISO 7064 MOD 11,10 check digit. OIB is unique, unchangeable, and unrepeatable, and is the permanent identification code of every Croatian citizen and every legal person headquartered in Croatia."
+where_found = "Croatian national identity card (Osobna iskaznica), passport, driving licence, tax records (Porezna uprava lookup), and most personal documents."
+format = "11 digits — 10 random digits plus a check digit; permanent, unique, and assigned to every Croatian citizen and legal person."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "validated"
+detail = "validateHrvatskaOsobniIdentifikacijskiBroj"
