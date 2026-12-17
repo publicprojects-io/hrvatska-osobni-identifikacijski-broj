@@ -1,7 +1,7 @@
 ---
 title: "Specification: Personal Identification Number (OIB) (Croatia)"
 identifier: hrvatska-osobni-identifikacijski-broj
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Personal Identification Number (OIB) — Osobni identifikacijski broj (OIB) |
 | Country | Croatia (Hrvatska), ISO 3166 code `HR` |
 | Slug | `hrvatska-osobni-identifikacijski-broj` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`hrvatska-osobni-identifikacijski-broj`](https://github.com/publicprojects-io/hrvatska-osobni-identifikacijski-broj/tree/main/implementations/rust) (Rust) |
 

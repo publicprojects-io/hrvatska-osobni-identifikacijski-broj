@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/hrvatska-osobni-identifikacijski-broj-with-typescript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the Personal Identification Number (OIB) of Croatia: format, embedded date and check digit where published.",
   "keywords": [
     "national-identifier",

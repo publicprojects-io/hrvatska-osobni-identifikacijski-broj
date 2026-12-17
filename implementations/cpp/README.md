@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::hrvatska_oso
 include(FetchContent)
 FetchContent_Declare(hrvatska_osobni_identifikacijski_broj
   GIT_REPOSITORY https://github.com/publicprojects-io/hrvatska-osobni-identifikacijski-broj.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(hrvatska_osobni_identifikacijski_broj)
 target_link_libraries(your_target PRIVATE publicprojects::hrvatska_osobni_identifikacijski_broj)

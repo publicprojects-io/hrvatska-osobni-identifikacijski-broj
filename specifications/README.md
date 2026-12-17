@@ -1,7 +1,7 @@
 ---
 title: "hrvatska-osobni-identifikacijski-broj-with-specifications"
 identifier: hrvatska-osobni-identifikacijski-broj
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Personal Identification Number (OIB) (Croatia)"
 identifier: hrvatska-osobni-identifikacijski-broj
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -146,5 +146,5 @@ function digits_of(s):
 
 ## Source
 
-The reference implementation is section `hrvatska-osobni-identifikacijski-broj` of `generator/defs/hrvatska-osobni-identifikacijski-broj/defs/rust.rs` in the Rust
+The reference implementation is section `hrvatska-osobni-identifikacijski-broj` of `hrvatska-osobni-identifikacijski-broj/defs/rust.rs` in the Rust
 generator, emitted as the crate [`hrvatska-osobni-identifikacijski-broj`](https://github.com/publicprojects-io/hrvatska-osobni-identifikacijski-broj/tree/main/implementations/rust).
